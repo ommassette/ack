@@ -1,0 +1,124 @@
+/* portal.css */
+
+/* Sub-page Specific Hero Configuration to exactly match Main Hero visual stack layout */
+.sub-hero {
+  min-height: 45vh !important;
+  padding: 4rem 0;
+}
+
+/* Parent Portal Card Styling built strictly with Main Theme variables */
+.portal-card {
+  border: 1px solid #eee;
+  border-radius: 6px;
+  box-shadow: 0 20px 40px -20px rgba(11,29,81,.15);
+  background: #fff;
+  overflow: hidden;
+  position: relative;
+}
+
+.portal-header {
+  background: linear-gradient(135deg, var(--navy), var(--purple));
+  color: #fff;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  position: relative;
+  border-bottom: 3px solid var(--gold);
+}
+
+.portal-header::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 50% 0%, rgba(201,162,75,.15), transparent 60%);
+}
+
+.portal-header i {
+  font-size: 2.5rem;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 0.75rem;
+  position: relative;
+  z-index: 1;
+}
+
+.portal-header h3 {
+  font-weight: 700;
+  position: relative;
+  z-index: 1;
+}
+
+.text-cream-fade {
+  color: #e0dcf0;
+  font-size: 0.9rem;
+  position: relative;
+  z-index: 1;
+}
+
+.portal-body {
+  padding: 2.5rem 2rem;
+}
+
+.portal-body .form-label {
+  color: var(--navy);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.portal-body .form-control {
+  background: var(--cream);
+  border: 1px solid rgba(11,29,81,0.1);
+  color: var(--navy);
+  font-family: 'Inter', sans-serif;
+  padding: 0.6rem 0.75rem;
+}
+
+.portal-body .form-control:focus {
+  border-color: var(--purple);
+  box-shadow: 0 0 0 0.25rem rgba(75,42,134,0.15);
+  background: #fff;
+}
+
+.portal-body .input-group-text {
+  background: rgba(11,29,81,0.05);
+  border: 1px solid rgba(11,29,81,0.1);
+  color: var(--purple);
+}
+
+.portal-body .form-check-input:checked {
+  background-color: var(--purple);
+  border-color: var(--purple);
+}
+
+.forgot-link {
+  color: var(--purple);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.forgot-link:hover {
+  color: var(--gold);
+}
+
+/* Isolated Mobile Layout Fixes - Laptop code remains 100% untouched */
+@media (max-width: 768px) {
+  .sub-hero {
+    min-height: auto !important;
+    padding: 2.5rem 0 !important;
+  }
+  .portal-card {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    max-width: 100% !important;
+  }
+  .portal-header {
+    padding: 1.75rem 1.25rem !important;
+  }
+  .portal-header i {
+    font-size: 2rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+  .portal-body {
+    padding: 1.5rem 1.25rem !important;
+  }
+}

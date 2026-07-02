@@ -1,0 +1,45 @@
+/* Timelines, Steps & Inline utilities constructed with main theme variables */
+  .step-number {
+    width: 44px; height: 44px; background: linear-gradient(135deg, var(--navy), var(--purple));
+    color: var(--gold); border: 2px solid var(--gold); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.25rem;
+  }
+  .download-item-card {
+    border: 1px solid #eee; border-radius: 6px; padding: 1.25rem;
+    background: #fff; transition: all .3s ease;
+  }
+  .download-item-card:hover {
+    box-shadow: 0 12px 24px -10px rgba(11,29,81,.15); transform: translateY(-2px);
+  }
+  .pdf-icon-frame {
+    width: 44px; height: 44px; border-radius: 6px;
+    background: var(--cream); color: var(--purple);
+    display: flex; align-items: center; justify-content: center; font-size: 1.25rem;
+  }
+  .info-border-panel {
+    background: #fff; border-radius: 6px; padding: 1.5rem;
+    border: 1px solid #eee; position: relative; overflow: hidden;
+  }
+  .info-border-panel::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+  }
+  .info-border-panel.navy-line::before { background: var(--navy); }
+  .info-border-panel.purple-line::before { background: var(--purple); }
+
+  /* Isolated Mobile Layout Fixes - Laptop code remains 100% untouched */
+  @media (max-width: 768px) {
+    .step-number {
+      width: 38px !important;
+      height: 38px !important;
+      font-size: 1.1rem !important;
+    }
+    .download-item-card {
+      padding: 1rem !important;
+      margin-bottom: 1rem !important;
+    }
+    .info-border-panel {
+      padding: 1.25rem !important;
+      margin-bottom: 1rem !important;
+    }
+  }

@@ -1,0 +1,42 @@
+.step-card {
+    border: 1px solid #eee; border-radius: 6px; background: #fff; padding: 2.5rem 2rem 2rem 2rem;
+    position: relative; height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .step-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+  .step-number {
+    position: absolute; top: -20px; left: 2rem; width: 40px; height: 40px;
+    background: var(--gold); color: var(--navy); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-family: 'Inter', sans-serif; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  .doc-box {
+    border: 1px solid #eee; border-left: 4px solid var(--purple); background: #fff;
+    padding: 1.5rem; border-radius: 6px; height: 100%; transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .doc-box:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+  .img-frame {
+    position: relative; border-radius: 6px; overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  }
+  .img-frame::after {
+    content: ''; position: absolute; inset: 0;
+    border: 2px solid var(--gold); margin: 12px; border-radius: 4px; pointer-events: none;
+  }
+
+  /* Isolated Mobile Layout Fixes - Laptop code remains 100% untouched */
+  @media (max-width: 768px) {
+    .step-card {
+      padding: 2.25rem 1.25rem 1.5rem 1.25rem !important;
+      margin-bottom: 2rem !important;
+    }
+    .step-number {
+      left: 1.25rem !important;
+    }
+    .doc-box {
+      padding: 1.25rem !important;
+      margin-bottom: 1.25rem !important;
+    }
+    .img-frame {
+      margin-bottom: 1.5rem !important;
+    }
+  }

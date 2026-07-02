@@ -1,0 +1,297 @@
+<!-- teacherdash.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Teacher Management Portal | ACK St Johns Kangemi</title>
+<meta name="description" content="Secure administrative faculty hub for publishing academic outcomes, tracking CBC competency metrics, and deploying revision packages." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+<link rel="stylesheet" href="css/portal.css" />
+<link rel="stylesheet" href="css/teacherdash.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <div class="crest">SJ</div>
+      <div class="brand-text">
+        <div class="school">ACK St Johns</div>
+        <div class="sub">Faculty Terminal</div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="nav">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item">
+          <span class="nav-link text-muted small me-2"><i class="bi bi-person-circle me-1" style="color:var(--purple);"></i>Educator Active</span>
+        </li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn btn-outline-dark px-4" href="portal.html">Sign Out</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header Faculty Banner -->
+<header class="hero d-flex align-items-center sub-hero" style="min-height: 35vh !important; padding: 3rem 0;">
+  <div class="container position-relative" style="z-index:3;">
+    <div class="row align-items-center">
+      <div class="col-lg-9">
+        <div class="eyebrow mb-2">Internal Management Pipeline</div>
+        <h1 class="mb-3" style="font-size: 2.5rem;">Teacher Management Portal</h1>
+        <p class="lead mb-0 text-white-50 fs-6">Publish academic outcomes, update resource matrices, and issue general information directives.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Main Workspace Content Section -->
+<main class="section py-5">
+  <div class="container">
+    
+    <!-- Tab Selectors Component Layout -->
+    <ul class="nav nav-tabs custom-nav-tabs mb-4 fade-up" id="teacherPanelTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="students-tab" data-bs-toggle="tab" data-bs-target="#students-pane" type="button" role="tab">
+          <i class="bi bi-person-plus-fill me-2"></i>Student Records & Scores
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="materials-tab" data-bs-toggle="tab" data-bs-target="#materials-pane" type="button" role="tab">
+          <i class="bi bi-file-earmark-arrow-up-fill me-2"></i>Revision Materials
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="newsletters-tab" data-bs-toggle="tab" data-bs-target="#newsletters-pane" type="button" role="tab">
+          <i class="bi bi-newspaper me-2"></i>Newsletters & Circulars
+        </button>
+      </li>
+    </ul>
+
+    <!-- Tab Panels Container Area -->
+    <div class="tab-content" id="teacherPanelTabsContent">
+        
+      <!-- PANE 1: Student Data & Performance Records -->
+      <div class="tab-pane fade show active" id="students-pane" role="tabpanel" aria-labelledby="students-tab">
+        <div class="row g-4">
+          
+          <!-- Form Submission Card Component -->
+          <div class="col-lg-5 fade-up">
+            <div class="dash-panel-card">
+              <div class="dash-panel-header">
+                <i class="bi bi-plus-circle me-2" style="color:var(--gold);"></i>Register Performance Metrics
+              </div>
+              <div class="dash-panel-body">
+                <form method="POST" action="#" onsubmit="event.preventDefault(); alert('CBC record logged successfully into staging table.');">
+                  <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                      <label class="form-label text-navy fw-semibold small">First Name</label>
+                      <input type="text" class="form-control" placeholder="e.g. John" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label text-navy fw-semibold small">Last Name</label>
+                      <input type="text" class="form-control" placeholder="e.g. Doe" required>
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label text-navy fw-semibold small">Date of Birth (DDMMYYYY)</label>
+                    <input type="text" class="form-control" placeholder="01082016" minlength="8" maxlength="8" pattern="[0-9]{8}" title="Please enter 8 digits matching DDMMYYYY layout" required>
+                    <div class="form-text text-muted small" style="font-size:0.75rem;">Strictly 8 digits without dashes or spaces.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label text-navy fw-semibold small">Subject Domain</label>
+                    <select class="form-select">
+                      <option>Mathematics Activity</option>
+                      <option>English Language Arts</option>
+                      <option>Science & Tech Activity</option>
+                      <option>Agriculture Activity</option>
+                      <option>Creative Arts & Sports</option>
+                    </select>
+                  </div>
+                  <div class="row g-3 mb-4">
+                    <div class="col-6">
+                      <label class="form-label text-navy fw-semibold small">Score Percentage</label>
+                      <input type="number" class="form-control" min="0" max="100" placeholder="85" required>
+                    </div>
+                    <div class="col-6">
+                      <label class="form-label text-navy fw-semibold small">Competency Rating</label>
+                      <select class="form-select">
+                        <option>Exceeding Expectations</option>
+                        <option>Meeting Expectations</option>
+                        <option>Approaching Expectations</option>
+                      </select>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-gold w-100 py-2.5">Commit Record Entry</button>
+                </form>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Roster Overview Data-Grid Component -->
+          <div class="col-lg-7 fade-up">
+            <div class="dash-panel-card h-100">
+              <div class="dash-panel-header">
+                <i class="bi bi-collection-play me-2" style="color:var(--gold);"></i>Active Class Roster Overview
+              </div>
+              <div class="dash-panel-body">
+                <div class="table-responsive">
+                  <table class="table table-hover align-middle table-custom-profile mb-0">
+                    <thead>
+                      <tr>
+                        <th>Student Identity</th>
+                        <th>DOB Context</th>
+                        <th>Domain Track</th>
+                        <th class="text-center">Metric</th>
+                        <th>Competency</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="fw-semibold text-navy serif fs-5">Jane Mwangi</td>
+                        <td class="text-muted">14052016</td>
+                        <td>Mathematics</td>
+                        <td class="text-center fw-bold text-navy">92%</td>
+                        <td><span class="badge" style="background-color: var(--purple);">Exceeding</span></td>
+                      </tr>
+                      <tr>
+                        <td class="fw-semibold text-navy serif fs-5">Alex Kiprono</td>
+                        <td class="text-muted">22112015</td>
+                        <td>Science & Tech</td>
+                        <td class="text-center fw-bold text-navy">78%</td>
+                        <td><span class="badge" style="background-color: var(--navy);">Meeting</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- PANE 2: Revision Materials Upload Pipeline -->
+      <div class="tab-pane fade" id="materials-pane" role="tabpanel" aria-labelledby="materials-tab">
+        <div class="dash-panel-card max-width-form fade-up" style="max-width: 650px; margin: 0 auto;">
+          <div class="dash-panel-header">
+            <i class="bi bi-cloud-arrow-up-fill me-2" style="color:var(--gold);"></i>Publish Downloadable PDF Material
+          </div>
+          <div class="dash-panel-body">
+            <form method="POST" enctype="multipart/form-data" action="#" onsubmit="event.preventDefault(); alert('Revision document packaged and uploaded to cloud node successfully.');">
+              <div class="mb-3">
+                <label class="form-label text-navy fw-semibold small">Resource Pack Title</label>
+                <input type="text" class="form-control" placeholder="e.g. Grade 4 End-Term Revision Blueprint" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label text-navy fw-semibold small">Target Grade Level Context</label>
+                <input type="text" class="form-control" placeholder="e.g. Grade 4 / Class 5 Track" required>
+              </div>
+              <div class="mb-4">
+                <label class="form-label text-navy fw-semibold small">Upload File Resource (PDF Format Only)</label>
+                <input type="file" class="form-control" accept=".pdf" required>
+              </div>
+              <button type="submit" class="btn btn-gold w-100 py-2.5">Deploy Document Resource</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- PANE 3: Newsletters Circular Publication -->
+      <div class="tab-pane fade" id="newsletters-pane" role="tabpanel" aria-labelledby="newsletters-tab">
+        <div class="dash-panel-card max-width-form fade-up" style="max-width: 650px; margin: 0 auto;">
+          <div class="dash-panel-header">
+            <i class="bi bi-broadcast me-2" style="color:var(--gold);"></i>Issue Circular / Newsletter Package
+          </div>
+          <div class="dash-panel-body">
+            <form method="POST" enctype="multipart/form-data" action="#" onsubmit="event.preventDefault(); alert('Administrative bulletin published onto active parent nodes.');">
+              <div class="mb-3">
+                <label class="form-label text-navy fw-semibold small">Bulletin Circular Title</label>
+                <input type="text" class="form-control" placeholder="e.g. Term 2 Mid-Term Logistics Circular" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label text-navy fw-semibold small">Summary Synopsis</label>
+                <textarea class="form-control" rows="3" placeholder="Brief outline of contents contained inside this notice file..." required></textarea>
+              </div>
+              <div class="mb-4">
+                <label class="form-label text-navy fw-semibold small">Attach Official Broadcast File (PDF / Doc)</label>
+                <input type="file" class="form-control" required>
+              </div>
+              <button type="submit" class="btn btn-gold w-100 py-2.5">Publish Circular Directive</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="d-flex align-items-center gap-3 mb-3">
+          <div class="crest">SJ</div>
+          <div><div class="serif fs-4 text-white">ACK St Johns</div><div style="letter-spacing:.25em;color:var(--gold);font-size:.75rem;">KANGEMI</div></div>
+        </div>
+        <p>An Anglican school committed to shaping learners of faith, intellect and integrity in the heart of Kangemi.</p>
+        <div class="social mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Explore</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#programs">Academics</a></li>
+          <li><a href="index.html#news">News</a></li>
+          <li><a href="index.html#contact">Admissions</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h6>Academics</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html#programs">Early Years</a></li>
+          <li><a href="index.html#programs">Primary</a></li>
+          <li><a href="index.html#programs">Junior Secondary</a></li>
+          <li><a href="index.html#programs">Chaplaincy</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6>Contact</h6>
+        <p class="mb-2"><i class="bi bi-geo-alt-fill me-2" style="color:var(--gold)"></i>Kangemi, Nairobi, Kenya</p>
+        <p class="mb-2"><i class="bi bi-telephone-fill me-2" style="color:var(--gold)"></i>+254 700 000 000</p>
+        <p class="mb-2"><i class="bi bi-envelope-fill me-2" style="color:var(--gold)"></i>info@ackstjohnskangemi.ac.ke</p>
+      </div>
+    </div>
+    <div class="copyright">© <span id="yr"></span> ACK St Johns Kangemi. All Rights Reserved. · <em>In Christ, We Excel.</em></div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.15});
+  document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

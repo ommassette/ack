@@ -1,0 +1,26 @@
+.article-body { font-size: 1.1rem; line-height: 1.8; color: #333; }
+  .article-body p { margin-bottom: 1.75rem; }
+  .article-meta-box { border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 1rem 0; }
+  .meta-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--navy); font-weight: 500; }
+  .recent-post-card { display: flex; gap: 1rem; align-items: center; text-decoration: none; padding: 0.75rem 0; border-bottom: 1px solid #f0f0f0; }
+  .recent-post-card:last-child { border-bottom: none; }
+  .recent-post-img { width: 70px; height: 70px; border-radius: 4px; object-fit: cover; }
+  .sidebar-box { border: 1px solid #eee; border-radius: 6px; padding: 1.75rem; background: #fff; }
+
+  /* Isolated Mobile Layout Fixes - Laptop code remains 100% untouched */
+  @media (max-width: 768px) {
+    .article-body {
+      font-size: 1rem !important;
+      line-height: 1.6 !important;
+    }
+    .article-body p {
+      margin-bottom: 1.25rem !important;
+    }
+    .article-meta-box {
+      padding: 0.75rem 0 !important;
+    }
+    .sidebar-box {
+      padding: 1.25rem !important;
+      margin-bottom: 1.5rem !important;
+    }
+  }
